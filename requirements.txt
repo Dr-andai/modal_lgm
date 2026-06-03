@@ -1,0 +1,9 @@
+pandas
+numpy
+lightgbm
+optuna
+scikit-learn
+scipy
+matplotlib
+modal-client
+tqdm
